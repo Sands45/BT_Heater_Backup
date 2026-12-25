@@ -49,3 +49,13 @@ repo = mainsail-crew/mainsail
 channel = stable
 type = web
 
+[moongate]
+
+[update_manager moongate]
+type = git_repo
+path = /home/ian/moongate
+origin = https://github.com/PEEKYPAUL/moongate.git
+primary_branch = master
+managed_services = moonraker
+install_script = klipper-plugin/update.sh
+
